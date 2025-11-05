@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlightAPI", "FlightAPI\FlightAPI.csproj", "{7A92E455-219C-4CB8-A695-7953EF477DBA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlightAPIModels", "FlightAPIModels\FlightAPIModels.csproj", "{570BC092-5086-487A-B026-565CBE05AB1B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7A92E455-219C-4CB8-A695-7953EF477DBA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A92E455-219C-4CB8-A695-7953EF477DBA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A92E455-219C-4CB8-A695-7953EF477DBA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A92E455-219C-4CB8-A695-7953EF477DBA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{570BC092-5086-487A-B026-565CBE05AB1B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{570BC092-5086-487A-B026-565CBE05AB1B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{570BC092-5086-487A-B026-565CBE05AB1B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{570BC092-5086-487A-B026-565CBE05AB1B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {580BD728-A043-4F46-A43F-F6A75320FE92}
+	EndGlobalSection
+EndGlobal
